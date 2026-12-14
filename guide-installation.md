@@ -42,7 +42,7 @@ Une fois le logiciel ouvert, appuyez sur **Ctrl + L** ou cliquez en haut de la p
 
 ## Étape 8
 
-Dans la liste des modèles disponibles, cliquez sur **"Gemma 3 12B"** pour le sélectionner.
+Dans la liste des modèles disponibles, cliquez sur **"Qwen 3.5 8b"** pour le sélectionner.
 
 ![Tuto 07](pictures/tuto07.png)
 
