@@ -166,6 +166,7 @@ Piste 2 : Intégrer la possibilité d'utiliser différents moteurs d'IA afin de 
 - Matthieu Farcot, Lycée Louis de Cormontaigne : Responsable de projet, Création site web, Création ressources graphiques, Choix plateforme, Encadrement
 - Enzo Theveniaud, stagiaire 2PRO TNE (Transition Numérique et Enérgétique), Lycée Louis de Cormontaigne : Benchmarks, Recherche sur le system prompt, Travail sur le démonstrateur, génération des ressources de test
 - Cédric Willigsecker Miot, stagiaire 2PRO TNE (Transition Numérique et Enérgétique), Lycée Louis de Cormontaigne : Modèle 3D du logo, Intégration A-Frame
+- Moadh Kamel, stagiaire 1ere Pro CIEL, Lycée Louis de Cormontaigne : Captures d'écrans, mise à jour
 
 # Accès à la béta
 
